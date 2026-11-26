@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Muxnex</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 5rem;
+    color: #1d1d1f; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #f5f5f7; background: #0f0f12; } }
+  h1 { font-size: 2rem; letter-spacing: -0.02em; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
+  .q { font-weight: 600; margin-bottom: 0.2rem; margin-top: 1.5rem; }
+  p.a { margin-top: 0; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(128,128,128,0.25); color: #86868b; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<h1>Muxnex Support</h1>
+<p>Email <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a> and you
+will get a reply. Please include your macOS version and your Mac model.</p>
+
+<h2>Common questions</h2>
+
+<p class="q">Why does Muxnex ask for audio permission?</p>
+<p class="a">Per-app volume and split output use Core Audio process taps, which
+macOS classes as audio input. Muxnex never records, stores or sends audio — the
+tapped stream is given a volume and passed straight to your output device.</p>
+
+<p class="q">Per-app volume is greyed out.</p>
+<p class="a">Process taps need macOS 14.2 or later, and some output devices do
+not support them. The Audio tab explains which applies. Master volume keeps
+working either way.</p>
+
+<p class="q">Audio routed to AirPods is out of sync with video.</p>
+<p class="a">Bluetooth headphones add latency; this is the headphones, not
+Muxnex. Route video apps to a wired or built-in output.</p>
+
+<p class="q">Screen time shows nothing.</p>
+<p class="a">The clock stops after two minutes without keyboard or mouse input.
+If you drive this Mac over Screen Sharing or automation, which produce no input
+events, turn off <em>Pause when idle</em> in Settings › Audio.</p>
+
+<p class="q">What does the trial include, and what happens after?</p>
+<p class="a">Everything is unlocked for seven days. After that, whole-machine
+network rates, master volume and output switching stay free. Per-app features
+need Muxnex Pro — one purchase, no subscription.</p>
+
+<p class="q">I bought Pro on another Mac.</p>
+<p class="a">Open Settings › Muxnex Pro and choose <strong>Restore</strong>.
+Purchases follow your Apple Account.</p>
+
+<p class="q">How do I delete what the app has stored?</p>
+<p class="a">Settings › Privacy &amp; Data › <strong>Delete all history</strong>.
+Removing the app deletes its preferences and history too.</p>
+
+<h2>Requirements</h2>
+<ul>
+  <li>macOS 14.0 or later</li>
+  <li>Apple silicon</li>
+  <li>Per-app volume and split output: macOS 14.2 or later</li>
+</ul>
+
+<footer>Muxnex · [YOUR COMPANY OR NAME]</footer>
+
+</body>
+</html>
